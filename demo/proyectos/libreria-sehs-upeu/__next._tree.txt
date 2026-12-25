@@ -1,0 +1,12 @@
+:HL["/demo-estudio-a-escala/_next/static/chunks/051_ei6tb765x.css","style"]
+:HL["/demo-estudio-a-escala/_next/static/chunks/02sl58f9z2csg.css","style"]
+:HL["/demo-estudio-a-escala/_next/static/media/1010081728d60ee5-s.p.28t2_pc6lv_06.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-a-escala/_next/static/media/29ec729e74790a33-s.p.3qh2nyhh7vs2v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-a-escala/_next/static/media/41060888aee0e607-s.p.3czaq2i0a43e-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-a-escala/cliente/logo-96.webp","image",{"imageSrcSet":"/demo-estudio-a-escala/cliente/logo-96.webp 1x, /demo-estudio-a-escala/cliente/logo-192.webp 2x"}]
+:HL["/demo-estudio-a-escala/cliente/libreria-960.webp","image",{"imageSrcSet":"/demo-estudio-a-escala/cliente/libreria-480.webp 480w, /demo-estudio-a-escala/cliente/libreria-800.webp 800w, /demo-estudio-a-escala/cliente/libreria-960.webp 960w","imageSizes":"100vw","fetchPriority":"high"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"libreria-sehs-upeu","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
+0:{"b":"xl7HHYMYZQdp1ATMcQ_03","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
