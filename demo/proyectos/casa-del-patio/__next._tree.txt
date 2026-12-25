@@ -1,0 +1,10 @@
+:HL["/demo-estudio-a-escala/_next/static/chunks/0e_a-a34ofxyf.css","style"]
+:HL["/demo-estudio-a-escala/_next/static/chunks/02sl58f9z2csg.css","style"]
+:HL["/demo-estudio-a-escala/_next/static/media/1010081728d60ee5-s.p.28t2_pc6lv_06.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-a-escala/_next/static/media/29ec729e74790a33-s.p.3qh2nyhh7vs2v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/demo-estudio-a-escala/_next/static/media/41060888aee0e607-s.p.3czaq2i0a43e-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"casa-del-patio","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"proyectos","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":"(sitio)","h":262240,"c":"$Q2"}]]
+0:{"b":"GSJ7YwcbbA6vJwcyzHauh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
